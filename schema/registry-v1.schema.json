@@ -32,7 +32,8 @@
         "language",
         "sound_count",
         "source_repo",
-        "source_ref"
+        "source_ref",
+        "source_path"
       ],
       "properties": {
         "name": {

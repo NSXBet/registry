@@ -48,7 +48,30 @@ Each entry in the `packs` array looks like this:
 }
 ```
 
-See the [full schema](schema/registry-v1.schema.json) for validation.
+**Required fields:** `name`, `display_name`, `version`, `trust_tier`, `categories`, `language`, `sound_count`, `source_repo`, `source_ref`, `source_path`
+
+See the [full schema](schema/registry-v1.schema.json) for validation rules.
+
+## Event categories
+
+| Category | Description |
+|---|---|
+| `session.start` | Claude Code session begins |
+| `task.acknowledge` | Task received and understood |
+| `task.complete` | Task finished successfully |
+| `task.error` | Task failed or encountered an error |
+| `task.progress` | Long-running task still in progress |
+| `input.required` | Waiting for user input |
+| `resource.limit` | Context window or token limit approaching |
+| `user.spam` | User sent messages too quickly |
+| `session.end` | Claude Code session ends |
+
+## Audio requirements
+
+- **Formats:** WAV, MP3, OGG, FLAC, M4A
+- **Max file size:** 10 MB per file
+- **Max pack size:** 50 MB total
+- **Source repo** must be publicly accessible on GitHub
 
 ## Trust tiers
 

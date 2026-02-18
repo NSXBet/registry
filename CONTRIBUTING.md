@@ -17,7 +17,7 @@ peonping-mypack/
   LICENSE             # Recommended
 ```
 
-See [peonping.com/create](https://peonping.com/create) for the full manifest format.
+See [openpeon.com/create](https://openpeon.com/create) for the full manifest format.
 
 ### 2. Tag a release
 
@@ -64,6 +64,8 @@ Example entry:
 }
 ```
 
+Use `"source_path": "."` when your pack is at the root of the repo. For monorepos with multiple packs, set `source_path` to the subdirectory containing `openpeon.json`.
+
 ### 5. Open a PR
 
 That's it. CI will validate your entry automatically. We'll review and merge. Once merged, your pack becomes available for installation.
@@ -78,7 +80,7 @@ That's it. CI will validate your entry automatically. We'll review and merge. On
 
 - Pack names must be unique (lowercase, hyphens, underscores)
 - Entries in `index.json` must be sorted alphabetically by `name`
-- Audio files: WAV, MP3, or OGG only
-- Max 1 MB per audio file, 50 MB total per pack
+- Audio files: WAV, MP3, OGG, FLAC, or M4A only
+- Max 10 MB per audio file, 50 MB total per pack
 - No offensive content
 - Source repo must be publicly accessible
